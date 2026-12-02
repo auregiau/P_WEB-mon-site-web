@@ -6,24 +6,28 @@
         <meta name="description" content="Page d'accueil du site officiel SnowCred">
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <link rel="stylesheet" href="media/styles/stylesheet_main_pages.css">
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
     </head>
     <body>
         <header>
             <div class="logo_bg">
-                <img src="media/images/logo.png" alt="Logo">
+                <a href="index.html"><img src="media/images/logo.png" alt="Logo"></a>
             </div>
 
             <nav>
                 <div class="nav_bg">
                     <div class="nav_container">
-                        <div>
-                            <a href="index.html">Accueil</a>
+                        <div class="nav_button_center">
+                            <a href="index.html"><div>Accueil</div></a>
                         </div>
-                        <div>
-                            <a href="boutique.html">Boutique</a>
+                        <div class="nav_button_center">
+                            <a href="boutique.html"><div>Boutique</div></a>
                         </div>
-                        <div>
-                            <a href="contact.html">Contact</a>
+                        <div class="nav_button_center">
+                            <a href="contact.html"><div>Contact</div></a>
                         </div>
                         </div>
                 </div>              
@@ -39,35 +43,32 @@
                 <h1>SnowCred</h1>
                 <p>
                     Bienvenue sur le site officiel de SnowCred, la marque de vêtements d'hiver de référence pour tous les plus grands sportifs du millieu. 
-                    Que vous cherchez des vêtements pour vos escapades en raquettes, ou pour performer vos plus beaux exploits sur les pistes, 
-                    SnowCred vous simplifiera le choix en proposant un seul vêtement de chaque type optimisé au maximum pour toutes vos aventures.
                 </p>
             </div>
         </section>
 
+        <div class="banner_fade"></div>
         <div class="background_cover">
             <section class="values_cards">
-                <div>
-                    <div class="card">
-                        <img src="media/images/qualite_image.webp" alt="Qualité">
-                        <div class="text_container">
-                            <h3>Qualité</h3>
-                            <p>Nous vous garantissons des vêtements de qualité qui vous suivront longtemps</p>
-                        </div>
+                <div class="card">
+                    <img src="media/images/qualite_image.webp" alt="Qualité">
+                    <div class="text_container">
+                        <h2>Qualité</h2>
+                        <p>Nous vous garantissons des vêtements de qualité qui vous suivront longtemps dans vos aventures</p>
                     </div>
-                    <div class="card">
-                        <img src="media/images/durabilite_image.jpg" alt="Durabilité">
-                        <div class="text_container">
-                            <h3>Durabilité</h3>
-                            <p>Nos vêtements sont produits en Suisse et fabriqués à partir de matériaux recyclés</p>
-                        </div>
+                </div>
+                <div class="card">
+                    <img src="media/images/durabilite_image.jpg" alt="Durabilité">
+                    <div class="text_container">
+                        <h2>Durabilité</h2>
+                        <p>Nos vêtements sont produits en Suisse et fabriqués à partir de matériaux recyclés</p>
                     </div>
-                    <div class="card">
-                        <img src="media/images/communaute_image.webp" alt="Communauté">
-                        <div class="text_container">
-                            <h3>Communauté</h3>
-                            <p>Nous construisons une communauté de sportifs et d'amateurs adeptes des sports d'hiver</p>
-                        </div>
+                </div>
+                <div class="card">
+                    <img src="media/images/communaute_image.webp" alt="Communauté">
+                    <div class="text_container">
+                        <h2>Communauté</h2>
+                        <p>Nous construisons une communauté de sportifs et d'amateurs adeptes des sports d'hiver</p>
                     </div>
                 </div>
             </section>
@@ -79,8 +80,11 @@
                     SnowCred est maintenant l'un des plus grands sponsor du Mondial à Crans-Montana, ainsi que de nombreux camps de ski pour jeunes, afin de perpétuer sa passion pour les sports d'hiver.
                 </p>
             </section>
-        </div>
 
+            <a href="boutique.html" class="shop_button"><div>Vers la boutique</div></a> 
+            
+        </div>
+        
         <footer>
             <div class="footer_frame">
                 <p>Copyright © 2026 Aurélien Giauque</p>
@@ -90,6 +94,6 @@
                     <a href="contact.html">contactez-nous</a>
                 </div>
             </div>
-        </footer>
+        </footer> 
     </body>
 </html>
