@@ -378,7 +378,7 @@ footer{
 }
 
 .title {
-    margin-top: 150px;
+    margin-top: 100px;
     text-align: center;
 }
 
@@ -419,7 +419,8 @@ footer{
 }
 
 .contact_title {
-    margin-top: 150px;
+    display: block;
+    margin-top: 100px;
     text-align: center;
 }
 
@@ -718,7 +719,7 @@ footer{
         gap: 100px;
         margin-bottom: 100px;
         width: 70%;
-        min-width: 900px;
+        min-width: 1000px;
     }
 
     .product_card{
@@ -763,8 +764,12 @@ footer{
         font-size: 100px;
     }
 
-    .title h1{
+    .title h1, .contact_title, .address h1{
         font-size: 60px;
+    }
+
+    .contact_title{
+        margin-top: 150px;
     }
 
     .main_container {
