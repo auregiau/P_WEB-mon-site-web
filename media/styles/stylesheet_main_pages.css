@@ -4,13 +4,15 @@
     --dark-shadow: rgb(146, 146, 146);
     --background-height: 900px;
     --background-height-mobile: 700px;
+    --lighter-main-color: rgb(238, 238, 238)
 }
 
 body{
     margin: 0px;
+    background-color: var(--lighter-main-color);
 }
 
-p, a {
+p, a, label, textarea, button {
     font-family: "Plus Jakarta Sans", sans-serif;
 }
 
@@ -33,11 +35,6 @@ h3{
     font-family: "Outfit", sans-serif;
     font-size: 20px;
 }
-
-body{
-    background-color: rgb(238, 238, 238);
-}
-
 
 header {
     position: fixed;
@@ -196,7 +193,11 @@ header .inverted_rad_bttm{
     display: flex;
     align-items: center;
     justify-content: center;
+    position: relative;
+    transform: translate(-50%, 0%);
+    left: 50%;
     width: 100%;
+    max-width: 400px;
     height: var(--background-height-mobile);
 }
 
@@ -225,7 +226,7 @@ header .inverted_rad_bttm{
 
 .background_cover {
     position: static;
-    background-color: var(--main-color);
+    background-color: var(--lighter-main-color);
     width: 100%;
     display: flex;
     align-items: center;
@@ -239,7 +240,7 @@ header .inverted_rad_bttm{
     top: var(--background-height-mobile);
     height: 100px;
     width: 100%;
-    background: linear-gradient(to top, rgb(231, 233, 233), rgba(231, 233, 233, 0%));
+    background: linear-gradient(to top, rgb(238, 238, 238), rgba(238, 238, 238, 0%));
 }
 
 .values_cards {
@@ -250,6 +251,7 @@ header .inverted_rad_bttm{
     gap: 5%;
     left: 10%;
     width:70%;
+    max-width: 400px;
     margin-top: 50px;
     margin-bottom: 50px;
     gap: 50px;
@@ -416,6 +418,120 @@ footer{
     margin: 0px;
 }
 
+.contact_title {
+    margin-top: 150px;
+    text-align: center;
+}
+
+.contact_flex {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 45px;
+    width: 80%;
+    max-width: 600px;
+    position: relative;
+    transform: translate(-50%, 0%);
+    left: 50%;
+    margin: 60px 0px
+}
+
+.contact_flex > div {
+    width: 100%;
+    background-color: var(--main-color);
+    border-radius: 40px;
+    margin: 0px;
+    box-shadow: 10px 10px 20px var(--dark-shadow),
+                -10px -10px 20px var(--bright-shadow);
+    box-sizing: border-box;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.contact_flex > div h3, .contact_flex > div p{
+    width: 100%;
+    margin: 0px;
+    padding: 10px;
+    box-sizing: border-box;
+    z-index: 10;
+}
+
+.form_div {
+    padding: 5px;
+}
+
+.contact_flex form{
+    width: 100%;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    z-index: 5;
+}
+
+.contact_flex fieldset{
+    width: 100%;
+    box-sizing: border-box;
+    border-radius: 30px;
+    padding: 15px;
+    border: none;
+    box-shadow: inset 5px 5px 10px var(--dark-shadow),
+                inset -5px -5px 10px var(--bright-shadow);
+                display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+}
+
+.contact_flex input, .contact_flex textarea{
+    width: 100%;
+    box-sizing: border-box;
+    border-radius: 15px;
+    padding: 15px;
+    border: none;
+    transition: box-shadow 0.5s;
+}
+
+.contact_flex input:focus, .contact_flex textarea:focus{
+    outline: none;
+    box-shadow: 5px 5px 10px var(--dark-shadow),
+                -5px -5px 10px var(--bright-shadow);
+}
+
+.contact_flex textarea{
+    resize: vertical;
+}
+
+.contact_flex button{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: black;
+    border: none;
+    padding: 10px;
+    width: 30%;
+    min-width: 120px;
+    border-radius: 50px;
+}
+.contact_flex button div{
+    color: white;
+}
+
+.mentions_legales {
+    width: 90%;
+    position: relative;
+    transform: translate(-50%, 0%);
+    left: 50%;
+    margin: 100px 0px 60px 0px;
+    max-width: 900px;
+}
+
+.mentions_legales h1{
+    text-align: center;
+}
 
 @media screen and (width >= 1024px) {
     header .logo_bg img{
@@ -524,6 +640,7 @@ footer{
 
     .intro_banner {
         height: var(--background-height);
+        max-width: 1440px;
     }
 
     .intro_banner div {
@@ -550,6 +667,7 @@ footer{
         flex-direction: row;
         left: 10%;
         width:80%;
+        max-width: 1440px;
         margin-top: 100px;
         margin-bottom: 100px;
     }
@@ -675,5 +793,9 @@ footer{
     .main_container a {
         padding: 20px;
     }
+
+    .mentions_legales {
+    margin: 150px 0px 60px 0px;
+}
 }
 

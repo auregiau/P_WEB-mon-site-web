@@ -5,9 +5,48 @@
         <title>SnowCred | Contact</title>
         <meta name="description" content="Page de contact SnowCred">
         <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="media/styles/stylesheet_main_pages.css">
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
     </head>
     <body>
-        <h1>Contact</h1>
+        <header>
+            <div class="logo_bg">
+                <a href="index.html"><img src="media/images/logo.png" alt="Logo"></a>
+            </div>
+
+            <div class="openBtn">
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+
+                <input type="checkbox" class="btnToggle"/>
+                
+                <nav class="nav_bg">
+                    <ul class="nav_container">
+                        <li class="nav_button_center">
+                            <a href="index.html"><div>Accueil</div></a>
+                        </li>
+                        <li class="nav_button_center">
+                            <a href="boutique.html"><div>Boutique</div></a>
+                        </li>
+                        <li class="nav_button_center">
+                            <a href="contact.html"><div>Contact</div></a>
+                        </li>
+                    </ul>
+                </nav>   
+            </div>           
+
+            <div class="inverted_rad_side"></div>
+            <div class="inverted_rad_bttm"></div>
+        </header>
+
+        <h1 class="contact_title">Contact</h1>
+
         <div class="contact_flex">
             <div class="adress">
                 <h3>Adresse</h3>
@@ -26,7 +65,7 @@
                 <p>snowcred@support.ch</p>
             </div>
 
-            <div>
+            <div class="form_div">
                 <h3>Envoyer un message</h3>
                 <form action="">
                     <fieldset>
@@ -44,9 +83,20 @@
                         <textarea name="message" id="message_text" placeholder="Entrez votre message" required rows="10" cols="30"></textarea>
                     </fieldset>
 
-                    <button type="submit">Envoyer</button>
+                    <button type="submit"><div>Envoyer</div></button>
                 </form>
             </div>
         </div>
+
+        <footer>
+            <div class="footer_frame">
+                <p>Copyright © 2026 Aurélien Giauque</p>
+                <div class="footer_nav">
+                    <a href="mentions_legales.html">mentions légales</a>
+                    <a href="auteur.html">auteur</a>
+                    <a href="contact.html">contactez-nous</a>
+                </div>
+            </div>
+        </footer> 
     </body>
 </html>
