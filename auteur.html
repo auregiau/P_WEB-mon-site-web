@@ -4,21 +4,70 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>SnowCred | Auteur du Site</title>
+        <link rel="stylesheet" href="/media/styles/stylesheet_main_pages.css">
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
     </head>
     <body>
-        <h1>
+        <header>
+            <div class="logo_bg">
+                <a href="index.html"><img src="./media/images/logo.png" alt="Logo"></a>
+            </div>
+
+            <div class="openBtn">
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+
+                <input type="checkbox" class="btnToggle"/>
+                
+                <nav class="nav_bg">
+                    <ul class="nav_container">
+                        <li class="nav_button_center">
+                            <a href="/index.html"><div>Accueil</div></a>
+                        </li>
+                        <li class="nav_button_center">
+                            <a href="/boutique.html"><div>Boutique</div></a>
+                        </li>
+                        <li class="nav_button_center">
+                            <a href="/contact.html"><div>Contact</div></a>
+                        </li>
+                    </ul>
+                </nav>   
+            </div>           
+
+            <div class="inverted_rad_side"></div>
+            <div class="inverted_rad_bttm"></div>
+        </header>
+        <h1 class="author_title">
             Créateur du site
         </h1>
-        <div>
-            <img src="media/images/Placeholder.png" alt="Photo de l'auteur">
-            <div>
+        <div class="author_main">
+            <img src="./media/images/auteur.JPG" alt="Photo de l'auteur">
+            <div class="author_name">
                 <h3>Auteur</h3>
                 <p>Aurélien Giauque</p>
             </div>
-            <div>
+            <div class="author_desc">
                 <h3>Présentation</h3>
                 <p>Mon anniversaire est le 3 juillet, et j'ai 19 ans. J'aime beacoup cuisiner ainsi que les travaux manuels, et bien évidemment, le ski. Je suis Valaisan et Genevois, et j'habite sur le canton de Vaud. Mon plat préféré est probablement les röstis montagnards, particulièrement ceux du vieux Barrage d'Émosson.</p>
             </div>
         </div>
+
+        <footer>
+            <div class="footer_frame">
+                <p>Copyright © 2026 Aurélien Giauque</p>
+                <div class="footer_nav">
+                    <a href="/mentions_legales.html">mentions légales</a>
+                    <a href="/auteur.html">auteur</a>
+                    <a href="/contact.html">contactez-nous</a>
+                </div>
+            </div>
+        </footer> 
+
     </body>
 </html>

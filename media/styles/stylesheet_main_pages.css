@@ -418,7 +418,7 @@ footer{
     margin: 0px;
 }
 
-.contact_title {
+.contact_title, .author_title {
     display: block;
     margin-top: 100px;
     text-align: center;
@@ -457,6 +457,21 @@ footer{
     padding: 10px;
     box-sizing: border-box;
     z-index: 10;
+}
+
+.contact_flex > div a {
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    z-index: 10;
+    text-decoration: underline;
+}
+
+.contact_flex span{
+    width: 200px;
+    height: 1px;
+    align-self: flex-start;
+    background-color: black;
 }
 
 .form_div {
@@ -532,6 +547,161 @@ footer{
 
 .mentions_legales h1{
     text-align: center;
+}
+
+.author_title {
+    width: 100%;
+    text-align: center;
+}
+
+.author_main {
+    position: relative;
+    width: 90%;
+    max-width: 600px;
+    transform: translate(-50%, 0%);
+    left: 50%;
+    padding: 15px;
+    box-shadow: 10px 10px 20px var(--dark-shadow),
+                -10px -10px 20px var(--bright-shadow);
+    box-sizing: border-box;
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 20px;
+    margin-bottom: 60px;
+}
+
+.author_main img {
+    position: relative;
+    width: 100%;
+    border-radius: 35px;
+}
+
+.author_main h3 {
+    margin-top: 10px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+.author_main p {
+    margin-top: 0px;
+    margin-bottom: 0px;
+    text-align: center;
+}
+
+
+@media screen and (width < 1024px) and (width > 600px ) {
+    header .logo_bg img{
+        position: absolute;
+        width: 100px;
+        height: 100px;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        z-index: 12;
+    }
+
+    header .logo_bg {
+        position: relative;
+        width: 150px;
+        height: 150px;
+        top: 0px;
+        left: 0%;
+        background-color: var(--main-color);
+        border-radius: 0px 0px 50px 0px;
+    }
+
+    header .inverted_rad_side{
+        position: absolute;
+        display: block;
+        width: 50px;
+        height: 100px;
+        top: 0px;
+        left: 150px;
+        background-color: rgba(255, 255, 255, 0);
+        box-shadow: 0px -50px 0px var(--main-color);
+        border-radius: 30px 0px 0px 0px;
+    }
+
+    header .inverted_rad_bttm{
+        position: absolute;
+        display: block;
+        width: 50px;
+        height: 100px;
+        top: 150px;
+        left: 0px;
+        background-color: rgba(255, 255, 255, 0);
+        box-shadow: 0px -50px 0px var(--main-color);
+        border-radius: 30px 0px 0px 0px;
+        z-index: 0;
+    }
+
+    .nav_bg {
+        position: fixed;
+        background-color: var(--main-color);
+        width: 400px;
+        height: 50px;
+        border-radius: 50px;
+        margin: 20px;
+        top: 0px;
+        right: 0px;
+        z-index: 5;
+        opacity: 0;
+    }
+
+    .btnToggle:checked ~ .nav_bg {
+        opacity: 1;
+    }
+
+    .nav_container{
+        position: relative;
+        width: 335px;
+        height: 100%;
+        display: flex;
+        flex-direction: row;
+        justify-content: flex-start;
+        align-items: center;
+        top: 0px;
+        left: 15px;
+        gap: 10px;
+        margin: 0px;
+        padding: 0px;
+    }
+
+    .nav_button_center {
+        text-decoration: none;
+        flex-grow: 1;
+        width: 80px;
+        height: 30px;
+        background-color: var(--main-color);
+        border-radius: 15px;
+        box-shadow: 5px 5px 10px var(--dark-shadow),
+                    -5px -5px 10px var(--bright-shadow);
+    }
+
+    .nav_button_center a{
+        background-color: rgba(255, 255, 255, 0);
+        border-radius: 15px;
+        box-shadow: 5px 5px 10px rgba(255, 255, 255, 0),
+                    -5px -5px 10px rgba(255, 255, 255, 0);
+        font-size: 15px;
+        text-align: center;
+        margin: 0px;
+        padding: 0px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .author_main {
+        padding: 40px;
+        border-radius: 80px;
+    }
+
+    .author_main img {
+        border-radius: 40px;
+    }
 }
 
 @media screen and (width >= 1024px) {
@@ -698,9 +868,14 @@ footer{
         height: 150px;
     }
 
+    .footer_frame > p {
+        margin-bottom: 30px;
+    }
+
     .footer_nav {
         display: flex;
-        width: 30%;
+        width: 50%;
+        max-width: 400px;
         justify-content: space-between;
         align-items: center;
         text-decoration: underline;
@@ -758,17 +933,19 @@ footer{
 
     .products img {
         border-radius: 35px;
+        --width: width: 100%;
+        flex-shrink: var(--width);
     }
 
     .title {
         font-size: 100px;
     }
 
-    .title h1, .contact_title, .address h1{
+    .title h1, .contact_title, .address h1, .author_title{
         font-size: 60px;
     }
 
-    .contact_title{
+    .contact_title, .author_title{
         margin-top: 150px;
     }
 
@@ -800,7 +977,16 @@ footer{
     }
 
     .mentions_legales {
-    margin: 150px 0px 60px 0px;
-}
+        margin: 150px 0px 60px 0px;
+    }
+
+    .author_main {
+        padding: 40px;
+        border-radius: 80px;
+    }
+
+    .author_main img {
+        border-radius: 40px;
+    }
 }
 
