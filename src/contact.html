@@ -2,8 +2,9 @@
 <html lang="fr">
     <head>
         <meta charset="utf-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>SnowCred | Les Pantalons</title>
+        <title>SnowCred | Contact</title>
+        <meta name="description" content="Page de contact SnowCred">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
         <link rel="stylesheet" href="/media/styles/stylesheet_main_pages.css">
         <link href="/media/images/logo.png" rel="icon" type="image/png">
 
@@ -44,19 +45,50 @@
             <div class="inverted_rad_side"></div>
             <div class="inverted_rad_bttm"></div>
         </header>
+        <main>
+            <h1 class="contact_title">Contact</h1>
+            <div class="contact_flex">
+                <div class="adress">
+                    <h2>Adresse</h2>
+                    <p>
+                        SnowCred SàRL<br>
+                        Churerstrasse 246<br>
+                        8330 Pfäffikon SZ<br>
+                        Switzerland
+                    </p>
+                </div>
+                
+                <div class="contact">
+                    <h2>Téléphone</h2>
+                    <a href="tel:+41220987654">+41 22 098 76 54</a>
+                    <span></span>
+                    <h2>E-Mail</h2>
+                    <a href="mailto:snowcred@support.ch">snowcred@support.ch</a>
+                </div>
 
-        <div class="main_container">
-            <img src="/media/images/les_pantalons.jpg" alt="Image des Pantalons">
+                <div class="form_div">
+                    <h2>Envoyer un message</h2>
+                    <form action="#">
+                        <fieldset>
+                            <label for="name_input">Votre Prénom et Nom</label>
+                            <input type="text" name="name" id="name_input" placeholder="John Doe" required>
+                        </fieldset>
 
-            <h1>Les Pantalons</h1>
+                        <fieldset>
+                            <label for="email_input">Votre E-Mail</label>
+                            <input type="email" name="email" id="email_input" placeholder="john_doe@gmail.com" required>
+                        </fieldset>
 
-            <p>
-                Les Pantalons SnowCred sont chauds, imperméables et doublés d'un revêtement en coton doux. Ils sont fabriqués à partir de P.E.T recyclé et fait une paire parfaite avec la Veste SnowCred. Ils ont également une ceinture ajustable afin de tenir fermement à la taille sans bretelles ennuyantes. Ils recouvrent aussi parfaitement les bottes de ski.
-            </p>
+                        <fieldset>
+                            <label for="message_text">Votre message</label>
+                            <textarea name="message" id="message_text" placeholder="Entrez votre message" required rows="10" cols="30"></textarea>
+                        </fieldset>
 
-            <a href="/boutique.html">Retour à la boutique</a>
-        </div>
-
+                        <button type="submit">Envoyer</button>
+                    </form>
+                </div>
+            </div>
+        </main>
         <footer>
             <div class="footer_frame">
                 <p>Copyright © 2026 Aurélien Giauque</p>
@@ -66,6 +98,6 @@
                     <a href="/contact.html">contactez-nous</a>
                 </div>
             </div>
-        </footer>
+        </footer> 
     </body>
 </html>
