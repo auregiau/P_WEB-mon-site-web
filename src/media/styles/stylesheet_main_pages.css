@@ -621,7 +621,7 @@ footer{
     border-radius: 35px;
 }
 
-.author_main h3 {
+.author_main div h2 {
     margin-top: 10px;
     margin-bottom: 10px;
     text-align: center;
