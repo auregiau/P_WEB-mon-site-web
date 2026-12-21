@@ -36,6 +36,12 @@ h3{
     font-size: 20px;
 }
 
+.title {
+    display: block;
+    margin-top: 75px;
+    text-align: center;
+}
+
 header {
     position: fixed;
     top: 0px;
@@ -187,12 +193,12 @@ header .inverted_rad_side{
 header .inverted_rad_bttm{
     position: absolute;
     display: block;
-    width: 30px;
-    height: 80px;
+    width: 50px;
+    height: 150px;
     top: 100px;
     left: 0px;
     background-color: rgba(255, 255, 255, 0);
-    box-shadow: 0px -30px 0px var(--main-color);
+    box-shadow: -10px -100px 10px -10px var(--main-color);
     border-radius: 30px 0px 0px 0px;
     z-index: 0;
 }
@@ -201,10 +207,10 @@ header .inverted_rad_side_shade{
     position: absolute;
     display: block;
     width: 35px;
-    height: 40px;
+    height: 50px;
     top: 0px;
     left: 100px;
-    box-shadow: -5px -5px 10px rgb(202, 202, 202);
+    box-shadow: -10px -10px 10px -5px rgb(202, 202, 202);
     border-radius: 30px 0px 0px 0px;
     z-index: 10;
 }
@@ -212,11 +218,11 @@ header .inverted_rad_side_shade{
 header .inverted_rad_bttm_shade{
     position: absolute;
     display: block;
-    width: 40px;
-    height: 30px;
+    width: 55px;
+    height: 35px;
     top: 100px;
     left: 0px;
-    box-shadow: -5px -5px 10px rgb(202, 202, 202);
+    box-shadow: -10px -10px 10px -5px rgb(202, 202, 202);
     border-radius: 30px 0px 0px 0px;
     z-index: 10;
 }
@@ -352,9 +358,10 @@ footer{
 .footer_frame{
     text-align: center;
     background-color: var(--lighter-main-color);
-    box-shadow: inset -10px -10px 20px var(--bright-shadow),
-                inset 10px 10px 20px var(--dark-shadow);
+    box-shadow: inset -7px -7px 14px var(--bright-shadow),
+                inset 7px 7px 14px var(--dark-shadow);
     border-radius: 75px;
+    margin: 0px;
     height: 90%;
     display: flex;
     align-items: center;
@@ -461,15 +468,9 @@ footer{
     text-align: center;
 }
 
-.main_container h1, .main_container p {
+.main_container p {
     text-align: center;
     margin: 0px;
-}
-
-.title > h1, .contact_title, .address h1, .author_title {
-    display: block;
-    margin-top: 100px;
-    text-align: center;
 }
 
 .contact_flex {
@@ -574,8 +575,11 @@ footer{
     display: flex;
     flex-direction: column;
     align-items: center;
-    background-color: black;
-    color: white;
+    background-color: var(--main-color);
+    color: black;
+    box-shadow: inset 5px 5px 10px var(--bright-shadow),
+                inset -5px -5px 10px var(--dark-shadow),
+                5px 5px 10px rgb(197, 197, 197);
     border: none;
     padding: 10px;
     width: 30%;
@@ -590,10 +594,7 @@ footer{
     left: 50%;
     margin: 100px 0px 80px 0px;
     max-width: 900px;
-}
-
-.mentions_legales h1{
-    text-align: center;
+    text-align: justify;
 }
 
 .author_main {
@@ -634,6 +635,11 @@ footer{
 
 
 @media screen and (max-width: 1023px) and (min-width: 600px ) {
+    .title{
+        font-size: 40px;
+        margin-top: 75px;
+    }
+
     header .logo_bg img{
         position: absolute;
         width: 100px;
@@ -679,12 +685,12 @@ footer{
     header .inverted_rad_bttm{
         position: absolute;
         display: block;
-        width: 30px;
-        height: 100px;
+        width: 50px;
+        height: 150px;
         top: 150px;
         left: 0px;
         background-color: rgba(255, 255, 255, 0);
-        box-shadow: 0px -50px 0px var(--main-color);
+        box-shadow: -10px -100px 10px -10px var(--main-color);
         border-radius: 30px 0px 0px 0px;
         z-index: 0;
     }
@@ -693,10 +699,10 @@ footer{
         position: absolute;
         display: block;
         width: 60px;
-        height: 60px;
+        height: 70px;
         top: 0px;
         left: 150px;
-        box-shadow: -7px -7px 14px rgb(202, 202, 202);
+        box-shadow: -14px -14px 14px -7px rgb(202, 202, 202);
         border-radius: 30px 0px 0px 0px;
         z-index: 10;
     }
@@ -704,11 +710,11 @@ footer{
     header .inverted_rad_bttm_shade{
         position: absolute;
         display: block;
-        width: 100px;
+        width: 80px;
         height: 60px;
         top: 150px;
         left: 0px;
-        box-shadow: -10px -10px 14px rgb(202, 202, 202);
+        box-shadow: -14px -14px 14px -7px rgb(202, 202, 202);
         border-radius: 30px 0px 0px 0px;
         z-index: 10;
     }
@@ -769,6 +775,10 @@ footer{
         justify-content: center;
     }
 
+    .footer_frame{
+        margin: 0px 15px;
+    }
+
     .author_main {
         padding: 40px;
         border-radius: 80px;
@@ -780,6 +790,11 @@ footer{
 }
 
 @media screen and (min-width: 1024px) {
+    .title{
+        font-size: 60px;
+        margin-top: 150px;
+    }
+
     header .logo_bg img{
         width: 150px;
         height: 150px;   
@@ -787,20 +802,20 @@ footer{
 
     .shadow_cover_a {
         position: absolute;
-        height: 140px;
+        height: 160px;
         width: 100%;
-        background: #CACACA;
-        background: linear-gradient(180deg,var(--main-color) 0%, var(--main-color) 80%, rgba(233, 233, 233, 0.01) 100%);
+        background: rgb(202, 202, 202);
+        background: linear-gradient(180deg,var(--main-color) 0%, var(--main-color) 75%, rgba(233, 233, 233, 0.01) 100%);
         z-index: 0;
     }
 
     .shadow_cover_b {
         position: absolute;
         height: 100px;
-        width: 40px;
+        width: 60px;
         top: 0px;
-        background: #CACACA;
-        background: linear-gradient(90deg,var(--main-color) 0%, var(--main-color) 75%, rgba(233, 233, 233, 0.01) 100%);
+        background: rgb(202, 202, 202);
+        background: linear-gradient(90deg,var(--main-color) 0%, var(--main-color) 60%, rgba(233, 233, 233, 0.01) 100%);
         z-index: -1;
     }
 
@@ -902,22 +917,22 @@ footer{
     header .inverted_rad_bttm{
         position: absolute;
         display: block;
-        width: 50px;
+        width: 100px;
         height: 150px;
         top: 200px;
         left: 0px;
-        box-shadow: 0px -100px 0px var(--main-color);
+        box-shadow: -30px -100px 20px -20px var(--main-color);
         border-radius: 50px 0px 0px 0px;
     }
 
     header .inverted_rad_side_shade{
         position: absolute;
         display: block;
-        width: 70px;
-        height: 65px;
+        width: 80px;
+        height: 80px;
         top: 100px;
         left: 200px;
-        box-shadow: -12px -12px 20px rgb(202, 202, 202);
+        box-shadow: -20px -20px 20px -10px rgba(202, 202, 202, 1);
         border-radius: 50px 0px 0px 0px;
         z-index: 10;
     }
@@ -929,7 +944,7 @@ footer{
         height: 70px;
         top: 200px;
         left: 0px;
-        box-shadow: -15px -15px 20px rgb(202, 202, 202);
+        box-shadow: -20px -20px 20px -10px rgb(202, 202, 202);
         border-radius: 50px 0px 0px 0px;
         z-index: 100;
     }
@@ -998,6 +1013,10 @@ footer{
         height: 150px;
     }
 
+    .footer_frame{
+        margin: 0px 50px;
+    }
+
     .footer_frame > p {
         margin-bottom: 30px;
     }
@@ -1063,11 +1082,6 @@ footer{
         width: 100%;
     }
 
-    .title > h1, .contact_title, .address h1, .author_title{
-        font-size: 60px;
-        margin-top: 150px;
-    }
-
     .main_container {
         position: relative;
         transform: translate(-50%, 0%);
@@ -1108,4 +1122,3 @@ footer{
         border-radius: 40px;
     }
 }
-
