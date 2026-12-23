@@ -42,6 +42,14 @@ h3{
     text-align: center;
 }
 
+legend {
+    display: none;
+}
+
+header label {
+    display: none;
+}
+
 header {
     position: fixed;
     top: 0px;
@@ -723,7 +731,7 @@ footer{
         position: fixed;
         background-color: var(--main-color);
         box-shadow: inset -7px -7px 14px rgb(202, 202, 202),
-                            10px 10px 10px rrgb(255, 255, 255);
+                    inset -7px -7px 14px rgb(255, 255, 255);
         width: 400px;
         height: 50px;
         border-radius: 50px;
